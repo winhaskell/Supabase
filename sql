@@ -9,3 +9,6 @@ alter table public.posts disable row level security;
 
 -- 3. 强制刷新 Supabase 的 API Schema 缓存
 NOTIFY pgrst, 'reload schema';
+
+Success. No rows returned
+
